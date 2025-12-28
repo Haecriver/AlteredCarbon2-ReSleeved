@@ -357,6 +357,7 @@
 				<powerConsumptionIdle>100</powerConsumptionIdle>
 				<tuneSeconds>10</tuneSeconds>
 				<retuneSeconds>10</retuneSeconds>
+				<bandwithTileDistance>100</bandwithTileDistance>
 			</li>
 		</comps>
 	</ThingDef>
