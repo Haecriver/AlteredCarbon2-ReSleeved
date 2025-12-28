@@ -52,7 +52,7 @@ namespace AlteredCarbon
             {
                 foreach (var linked in tunedCastingRelays.Where(x => x.TryGetComp<CompPowerTrader>().PowerOn))
                 {
-                    range += 5f;
+                    range += ((ThingWithComps)linked).TryGetComp<CompCastingRelay>()?.Props.bandwithTileDistance ?? 5f;
                 }
             }
             return range;

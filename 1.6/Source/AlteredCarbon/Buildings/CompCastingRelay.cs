@@ -17,6 +17,8 @@ namespace AlteredCarbon
 
         public int powerConsumptionIdle = 100;
 
+        public float bandwithTileDistance = 5f;
+
         public EffecterDef untunedEffect;
 
         public EffecterDef tuningEffect;
